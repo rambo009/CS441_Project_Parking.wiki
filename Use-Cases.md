@@ -25,3 +25,14 @@
 ### Reserve Parking (Administrative Interface)
 * Actor: Administrator
 * Description: The administrator would use a separate administrative interface that would enable them to could reserve single parking spots or entire areas. This could be used if there was going to be maintenance on a parking lot light, where maintenance vehicles would require use of the surrounding spots, or for reserving entire sections or levels for special events.
+
+
+Use Case Modeling
+________________
+
+Simplification of "What are the inputs and outputs the user sees?"
+Actors - Users, Admins, Developers, (Power Users?)
+SRS needs to make sense to everyone who reads it, including brand new users.
+Who is the user? What can we provide them in terms of functionality? What can they expect when they use our software? What is their process? Think like the user does.
+
+Test Plan (Unit Test? - GUI Centric)
