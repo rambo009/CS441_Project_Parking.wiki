@@ -11,19 +11,21 @@ We mostly did functional testing, with a bit of unit testing during development.
 ### Executable
 
 Verify the functionality of the stand-alone executable on multiple system environments to determine system compatibility. Run the program in the following scenarios: 
-* Windows 7 
-* Windows 10 
-* osX 
-* macOS 
-* Without mySQL (dll)
+* Windows 7 & Windows 10 
+* osX & macOS 
+* Without mySQL drivers / dll
+* Test DirectX 9, 11, and OpenGL Versions
 
-`Test Results: executable loads but throws the same error four times when loading without mySQL driver file(s) installed on Windows 10. Application is not able to connect to database server.`
+`Test Results: Executable loads but throws the same error four times when loading without mySQL driver file(s) installed on Windows 10. Application is not able to connect to database server.`
 > Resolution: include instructions to install mySQL driver with program release or build into installer
 
 ### User Interface
 
 * Test functionality of program in OS taskbar; can program be minimized and maximized from taskbar without issue?
-`Test Results: program can be minimized and maximized without issue in Windows.`
+* Test icon / logo in application title and taskbar
+
+`Test Results: Program can be minimized and maximized without issue in Windows. There's currently no icon set for application.`
+> Resolution: add program logo (.ico) to build.
 
 ## Front End Testing
 
@@ -34,8 +36,9 @@ Verify the functionality of the GUI when the windows are resized, maximized, or 
 * Test dynamic text scaling during window re-sizing
 * Test UI element dynamic scaling during window re-sizing (grid elements, buttons, and borders)
 * Test image scaling during window re-sizing
-`Test Results: Application is statically sized to 900x600 (approx). Application is capable of being resized, but no elements scale due to all elements having statically assigned values.
-> Resolution: Possibly reduce window width by 100 pixels to accomodate older resolutions of 800x600. Add UI element scaling to increase program usability on larger monitors.
+
+`Test Results: Application is statically sized to 900x600 (approx). Application is capable of being resized, but no elements scale due to all elements having statically assigned values.`
+> Resolution: Possibly reduce window width by 100 pixels to accommodate older resolutions of 800x600. Add UI element scaling to increase program usability on larger monitors.
 
 ### Operating System Interaction
 
@@ -46,3 +49,17 @@ Verify all memory is being de-allocated when application is closed or crashes. P
 
 ### Program Functionality
 Verify exceptions are 
+
+
+### Defensive Programming
+Verify both user and admin interfaces are safe from possible SQL injection attacks or other forms of malicious user input
+`Test Results: User interface has no form of input; all program interaction is done purely through UI button elements. Admin interface has minimal forms of user input; all cases allow only decimal input and a maximum of two characters.`
+> Test Passed.
+
+## Back End Testing
+
+### Database
+* Test requesting parking spots from multiple applications at the same time
+* Determine maximum amount of simultaneous users
+* Verify parking slots are being assigned based off FIFO queue
+* Test functionality and error handling when network connection is dropped or has packet loss
