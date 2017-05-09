@@ -11,8 +11,8 @@ We mostly did functional testing, with a bit of unit testing during development.
 ### Executable
 
 Verify the functionality of the stand-alone executable on multiple system environments to determine system compatibility. Run the program in the following scenarios: 
-* Windows 7 & Windows 10 
-* osX & macOS 
+* Windows 7 and Windows 10 
+* osX and macOS 
 * Without mySQL drivers / dll
 * Test DirectX 9, 11, and OpenGL Versions
 
@@ -48,8 +48,12 @@ Verify all memory is being de-allocated when application is closed or crashes. P
 * Test if program crashing due to exception will free up used memory
 
 ### Program Functionality
-Verify exceptions are 
-
+Perform basic functional testing, test functionality of main navigation page, subpages, and buttons.
+* Verify all new windows are opened within the main navigation page
+* Test functionality of all buttons
+*  Verify users can return to main menu at any time
+`Test Results: Users are not able to return to main menu from all pages. Each button opens a new instance of a window while keeping the previous one open; this could lead to user confusion.`
+> Resolution: Add wizard style 'back' button or 'return to main menu'. Use a main navigation window (that could host a frame) to open all pages in.
 
 ### Defensive Programming
 Verify both user and admin interfaces are safe from possible SQL injection attacks or other forms of malicious user input
