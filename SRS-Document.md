@@ -3,8 +3,9 @@
 <img src="https://github.com/rambo009/CS441_Project_Parking/blob/master/Media/PBS_Logo.png" width="50%" height="50%">
 # Parking Authority Software Requirements Specification
 </p>
- # Parking Authority Software Requirements Specification
-**## 1. Introduction**
+
+# Parking Authority Software Requirements Specification
+## 1. Introduction
 ### 1.1 Purpose
 The purpose of this document is to give a detailed overview of our parking administration system. The document will explain the system requirements, features, and use cases of the project. The document is intended for both the stakeholders as well as the developers of the system in order to formalize the application.
  
