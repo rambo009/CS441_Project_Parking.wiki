@@ -23,6 +23,7 @@ Verify the functionality of the stand-alone executable on multiple system enviro
 ### User Interface
 
 * Test functionality of program in OS taskbar; can program be minimized and maximized from taskbar without issue?
+`Test Results: program can be minimized and maximized without issue in Windows.`
 
 ## Front End Testing
 
@@ -33,8 +34,8 @@ Verify the functionality of the GUI when the windows are resized, maximized, or 
 * Test dynamic text scaling during window re-sizing
 * Test UI element dynamic scaling during window re-sizing (grid elements, buttons, and borders)
 * Test image scaling during window re-sizing
-
-
+`Test Results: Application is statically sized to 900x600 (approx). Application is capable of being resized, but no elements scale due to all elements having statically assigned values.
+> Resolution: Possibly reduce window width by 100 pixels to accomodate older resolutions of 800x600. Add UI element scaling to increase program usability on larger monitors.
 
 ### Operating System Interaction
 
