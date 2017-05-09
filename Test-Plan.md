@@ -17,6 +17,9 @@ Verify the functionality of the stand-alone executable on multiple system enviro
 * macOS 
 * Without mySQL (dll)
 
+`Test Results: executable loads but throws the same error four times when loading without mySQL driver file(s) installed on Windows 10. Application is not able to connect to database server.`
+> Resolution: include instructions to install mySQL driver with program release or build into installer
+
 ### User Interface
 
 * Test functionality of program in OS taskbar; can program be minimized and maximized from taskbar without issue?
@@ -31,9 +34,14 @@ Verify the functionality of the GUI when the windows are resized, maximized, or 
 * Test UI element dynamic scaling during window re-sizing (grid elements, buttons, and borders)
 * Test image scaling during window re-sizing
 
+
+
 ### Operating System Interaction
 
 Verify all memory is being de-allocated when application is closed or crashes. Perform unit tests to check memory for instances of application to verify nothing is left hanging.
 * Test if multiple windows can be created from simultaneous button clicks
 * Test if closing windows and application frees up used memory
 * Test if program crashing due to exception will free up used memory
+
+### Program Functionality
+Verify exceptions are 
