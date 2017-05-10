@@ -59,7 +59,7 @@ Perform basic functional testing, test functionality of main navigation page, su
 ### Defensive Programming
 Verify both user and admin interfaces are safe from possible SQL injection attacks or other forms of malicious user input
 
-`Test Results: User interface has no form of input; all program interaction is done purely through UI button elements. Admin interface has minimal forms of user input; all cases allow only decimal input and a maximum of two characters.`
+`Test Results: User interface has no form of input; all program interaction is done purely through UI button or radio elements. Admin interface has minimal forms of user input; all cases allow only decimal input and a maximum of two characters.`
 > Test Passed.
 
 ## Back End Testing
