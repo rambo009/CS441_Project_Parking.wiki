@@ -4,7 +4,7 @@
 
 # Test Plan
 
-We mostly did functional testing, with a bit of unit testing during development. As we implemented features (database queries, additional windows) we would include code to test the bounds of the functions. For example, with the basic getParkingSpot9)
+We mostly did functional testing, with a bit of unit testing during development. As we implemented features (database queries, additional windows) we would include code to test the bounds of the functions. For example, our most fundamental class is parkingRecord which contains all the methods associated with parking spot assignment; lot name, aisle letter, aisle number, and floor level. Throughout development modified this class when necessary in order to properly test database insertion and queries.
 
 ## Environmental Testing
 
@@ -52,17 +52,25 @@ Perform basic functional testing, test functionality of main navigation page, su
 * Verify all new windows are opened within the main navigation page
 * Test functionality of all buttons
 *  Verify users can return to main menu at any time
+
 `Test Results: Users are not able to return to main menu from all pages. Each button opens a new instance of a window while keeping the previous one open; this could lead to user confusion.`
 > Resolution: Add wizard style 'back' button or 'return to main menu'. Use a main navigation window (that could host a frame) to open all pages in.
 
 ### Defensive Programming
 Verify both user and admin interfaces are safe from possible SQL injection attacks or other forms of malicious user input
+
 `Test Results: User interface has no form of input; all program interaction is done purely through UI button elements. Admin interface has minimal forms of user input; all cases allow only decimal input and a maximum of two characters.`
 > Test Passed.
 
 ## Back End Testing
+Back end testing will be testing the maximum bounds of button functions and methods. The goal is to make sure that no user initiated action (function initiated from a button click or other user input) will cause the program to not perform correctly or possibly crash. If an error should be thrown, it should be caught and throw an error in a GUI dialogue and allow a graceful shutdown of the program.
 
 ### Database
+* Test requesting parking spot when all spots are taken (none are available)
+* Test releasing parking spot with no other spots taken (return lot to completely empty state)
+* Verify values cannot be inserted into parkingTableHeaders or transactionTableHeaders that will cause program to crash. Ensure required dependencies are met (primary keys and attribute constraints).
+
+### Network
 * Test requesting parking spots from multiple applications at the same time
 * Determine maximum amount of simultaneous users
 * Verify parking slots are being assigned based off FIFO queue
