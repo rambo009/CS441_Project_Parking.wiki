@@ -74,4 +74,4 @@ Back end testing will be testing the maximum bounds of button functions and meth
 * Test requesting parking spots from multiple applications at the same time
 * Determine maximum amount of simultaneous users
 * Verify parking slots are being assigned based off FIFO queue
-* Test functionality and error handling when network connection is dropped or has packet loss
+* Test functionality, stability, and error handling when network connection is dropped or has packet loss
